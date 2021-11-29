@@ -45,3 +45,11 @@ Traceback (most recent call last):
     import configparser
 ImportError: No module named configparser
 emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % ````
+
+3. needed to install output parser 'pip install configparser'
+
+````emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % pip install configparser
+Collecting configparser
+  Downloading configparser-5.1.0-py3-none-any.whl (19 kB)
+Installing collected packages: configparser
+Successfully installed configparser-5.1.0````
