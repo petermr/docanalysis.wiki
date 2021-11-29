@@ -51,7 +51,7 @@ Traceback (most recent call last):
   File "setup.py", line 8, in <module>
     import configparser
 ImportError: No module named configparser
-emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % 
+mannyrules@Mannys-MacBook-Pro-2021 docanalysis % 
 ````
 
 4. Did not install cleanly
@@ -63,7 +63,7 @@ pip install configparser
 ````
 
 ````
-emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % pip install configparser
+mannyrules@Mannys-MacBook-Pro-2021 docanalysis % pip install configparser
 Collecting configparser
   Downloading configparser-5.1.0-py3-none-any.whl (19 kB)
 Installing collected packages: configparser
@@ -82,7 +82,7 @@ Adding sgmllib3k 1.0.0 to easy-install.pth file
 
 Using /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages
 Finished processing dependencies for docanalysis==0.0.3
-emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis %     
+mannrules@Mannys-MacBook-Pro-2021 docanalysis %     
 ````
 
 * run `demo.py` as in `README`
