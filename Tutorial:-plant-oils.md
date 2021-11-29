@@ -26,7 +26,7 @@
 
 `Last login: Mon Nov 29 14:29:19 on ttys002
 mannyrules@Mannys-MacBook-Pro-2021 ~ % git clone https://github.com/petermr/docanalysis.git 
-Cloning into 'docanalysis'...
+Cloning into docanalysis...
 remote: Enumerating objects: 1793, done.
 remote: Counting objects: 100% (1793/1793), done.
 remote: Compressing objects: 100% (1242/1242), done.
