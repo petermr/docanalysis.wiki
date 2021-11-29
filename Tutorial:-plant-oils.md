@@ -51,9 +51,11 @@ Traceback (most recent call last):
   File "setup.py", line 8, in <module>
     import configparser
 ImportError: No module named configparser
-emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % ````
+emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % 
+````
 
 4. install configparser
+
 ````
 pip install configparser
 ````
