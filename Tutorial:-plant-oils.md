@@ -70,7 +70,11 @@ Installing collected packages: configparser
 Successfully installed configparser-5.1.0
 ````
 
+and end of `setup.py` dependencies...
+
 ````
+[...]
+
 Using /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages
 Searching for sgmllib3k==1.0.0
 Best match: sgmllib3k 1.0.0
