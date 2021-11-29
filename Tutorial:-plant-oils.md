@@ -54,7 +54,9 @@ ImportError: No module named configparser
 emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % 
 ````
 
-4. install configparser
+4. Did not install cleanly
+
+after changing to `python3` and reinstalling `spacy` seems to work so far.
 
 ````
 pip install configparser
