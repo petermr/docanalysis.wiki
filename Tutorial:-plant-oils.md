@@ -36,8 +36,15 @@ Receiving objects: 100% (1793/1793), 1.59 MiB | 4.93 MiB/s, done.
 Resolving deltas: 100% (594/594), done.
 ````
 
-2. 'cd docanalysis' to set the directory, and pasted from the instructions: 
-'python setup.py install'
+2.
+````
+cd docanalysis
+````
+3.
+````
+python setup.py install
+````
+gave error:
 
 ````mannyrules@Mannys-MacBook-Pro-2021 docanalysis % python setup.py install
 Traceback (most recent call last):
@@ -46,10 +53,15 @@ Traceback (most recent call last):
 ImportError: No module named configparser
 emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % ````
 
-3. needed to install output parser 'pip install configparser'
+4. install configparser
+````
+pip install configparser
+````
 
-````emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % pip install configparser
+````
+emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % pip install configparser
 Collecting configparser
   Downloading configparser-5.1.0-py3-none-any.whl (19 kB)
 Installing collected packages: configparser
-Successfully installed configparser-5.1.0````
+Successfully installed configparser-5.1.0
+````
