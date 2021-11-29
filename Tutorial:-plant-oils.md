@@ -8,10 +8,6 @@
 * Use supervised dictionaries for plants, country, organization, compounds, etc.
 * initial smoke-test
 
-## instructions
-
-Following https://github.com/petermr/docanalysis/blob/main/README.md and substituting plants for ethics.
-
 # file structure
 
 * CProject = `oil_brazil`
@@ -24,3 +20,7 @@ Following https://github.com/petermr/docanalysis/blob/main/README.md and substit
 # run docanalysis
 
 # log
+
+### 2021-11-29
+* followed instructions to install docanalysis
+
