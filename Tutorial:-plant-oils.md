@@ -67,3 +67,14 @@ Collecting configparser
 Installing collected packages: configparser
 Successfully installed configparser-5.1.0
 ````
+
+````
+Using /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages
+Searching for sgmllib3k==1.0.0
+Best match: sgmllib3k 1.0.0
+Adding sgmllib3k 1.0.0 to easy-install.pth file
+
+Using /Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/site-packages
+Finished processing dependencies for docanalysis==0.0.3
+emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis %     
+````
