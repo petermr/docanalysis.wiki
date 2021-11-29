@@ -22,7 +22,7 @@
 # log
 
 ### 2021-11-29
-* followed instructions to install `docanalysis`
+1. followed instructions to install `docanalysis`
 
 ````
 Last login: Mon Nov 29 14:29:19 on ttys002
@@ -36,3 +36,16 @@ Receiving objects: 100% (1793/1793), 1.59 MiB | 4.93 MiB/s, done.
 Resolving deltas: 100% (594/594), done.
 ````
 
+2. ran 'setup.py' as per instructions, but got this error:
+
+````mannyrules@Mannys-MacBook-Pro-2021 ~ % python setup.py install
+/System/Library/Frameworks/Python.framework/Versions/2.7/Resources/Python.app/Contents/MacOS/Python: can't open file 'setup.py': [Errno 2] No such file or directory````
+
+3. next I used 'cd docanalysis' to set the directory, and pasted from the instructions: 'python setup.py install'
+
+````mannyrules@Mannys-MacBook-Pro-2021 docanalysis % python setup.py install
+Traceback (most recent call last):
+  File "setup.py", line 8, in <module>
+    import configparser
+ImportError: No module named configparser
+emanuelfarruda@Mannys-MacBook-Pro-2021 docanalysis % ````
