@@ -24,3 +24,14 @@
 ### 2021-11-29
 * followed instructions to install docanalysis
 
+`Last login: Mon Nov 29 14:29:19 on ttys002`
+`mannyrules@Mannys-MacBook-Pro-2021 ~ % git clone https://github.com/petermr/docanalysis.git `
+`Cloning into 'docanalysis'...`
+`remote: Enumerating objects: 1793, done.`
+`remote: Counting objects: 100% (1793/1793), done.`
+`remote: Compressing objects: 100% (1242/1242), done.`
+`remote: Total 1793 (delta 594), reused 1717 (delta 539), pack-reused 0`
+`Receiving objects: 100% (1793/1793), 1.59 MiB | 4.93 MiB/s, done.`
+`Resolving deltas: 100% (594/594), done.`
+
+
