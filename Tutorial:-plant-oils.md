@@ -22,7 +22,7 @@
 # log
 
 ### 2021-11-29
-* followed instructions to install docanalysis
+* followed instructions to install `docanalysis`
 
 ````
 Last login: Mon Nov 29 14:29:19 on ttys002
