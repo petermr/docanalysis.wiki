@@ -1,5 +1,15 @@
 # `docanalysis` documentation
 
+- [`docanalysis` documentation](#docanalysis-documentation)
+  - [Tester](#tester)
+  - [Setting up (skip the step if you are running this in a Jupyter Notebook or Google Colab)](#setting-up-skip-the-step-if-you-are-running-this-in-a-jupyter-notebook-or-google-colab)
+  - [Installing `docanalysis`](#installing-docanalysis)
+  - [Running `docanalysis`](#running-docanalysis)
+    - [1. Download papers from EPMC (skip if you are analysing reports like IPCC)](#1-download-papers-from-epmc-skip-if-you-are-analysing-reports-like-ipcc)
+    - [2. Section the downloaded papers](#2-section-the-downloaded-papers)
+    - [3. Search papers...](#3-search-papers)
+      - [3.1. For specific terms using dictionaries](#31-for-specific-terms-using-dictionaries)
+        - [Default dictionary](#default-dictionary)
 ## Tester
 - Shweata N. Hegde
 - Windows 10 
