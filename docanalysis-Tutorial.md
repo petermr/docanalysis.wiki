@@ -233,3 +233,10 @@ Let's look at the results in more detail. Here's one entry from the output (in `
 ...
 ```
 `docanalysis` has pulled sentences that mention terms in the dictionary -- plant species name, for example. It also tells us that it comes from the ABS (abstract) section and the span (starting and ending character positions). You can check out the full results, [here](https://gist.github.com/ShweataNHegde/d94a9b59f12e562ebf92fc1ddea5ab2f).
+
+You can also search using multiple dictionaries. Like,
+
+```
+docanalysis --project_name terpene_20 --dictionary EO_PLANT EO_COMPOUND --output plant_compound.csv --make_json plant_compound.json
+```
+You can find the results, [here](https://gist.github.com/ShweataNHegde/f6a43fde6d31e381b70636367e6b714b).
