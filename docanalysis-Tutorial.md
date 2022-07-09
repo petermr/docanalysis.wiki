@@ -95,7 +95,7 @@ ERROR: section papers using --make_sections before search
 ```
 The last error message indicates that `docanalysis` is not meant to run just `pygetpapers`. Maybe I should make it say something useful. 
 
-#### 2. Section the downloaded papers
+### 2. Section the downloaded papers
 For `docanalysis` to ingest papers, they need to be sectioned. We do that by running: 
 ```
 docanalysis --project_name terpene_20 --make_section
@@ -148,8 +148,8 @@ Here's how the `tree` looks for a paper:
 |                   \---0_fn
 ```
 Now, we are ready to analyse papers in interesting ways!
-## 3. Search papers...
-### 3.1. For specific terms using dictionaries
+### 3. Search papers...
+#### 3.1. For specific terms using dictionaries
 Dictionaries are a set of terms -- plant names, country names, organization names, drugs -- with links to Wikidata. `docanalysis` has default dictionaries that you could use for searching. They are:
 - EO_ACTIVITY
 - EO_COMPOUND
@@ -166,7 +166,7 @@ Dictionaries are a set of terms -- plant names, country names, organization name
 - TEST_TRACE
 
 You can either use the default dictionaries or custom ones. If you have a custom dictionary, you can point `docanalysis` to it by giving its *absolute* path. 
-#### Default dictionary
+##### Default dictionary
 ```
 docanalysis --project_name terpene_20 --dictionary EO_PLANT --output plant.csv --make_json plant.json
 ```
@@ -229,6 +229,7 @@ Let's look at the results in more detail. Here's one entry from the output (in `
                 ]
             ]
         ],
-        "weight_0": 3
+        "weight_0": 
+...
 ```
-You can check out the full results, [here](https://gist.github.com/ShweataNHegde/d94a9b59f12e562ebf92fc1ddea5ab2f).
+`docanalysis` has pulled sentences that mention terms in the dictionary -- plant species name, for example. It also tells us that it comes from the ABS (abstract) section and the span (starting and ending character positions). You can check out the full results, [here](https://gist.github.com/ShweataNHegde/d94a9b59f12e562ebf92fc1ddea5ab2f).
