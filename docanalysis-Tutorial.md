@@ -278,9 +278,18 @@ MONEY Monetary values, including unit
 QUANTITY Measurements, as of weight or distance
 ORDINAL “first”, “second”
 CARDINAL Numerals that do not fall under another type
+
+`spispacy` does:
+...
+
+To use them from `docanalysis`, you specify the model using `--spacy_model`. Your command would look like this:
 ```
 
-To extract entities using `docanalysis`, you specify the model you want to use.
+```
+docanalysis --project_name terpene_20 --spacy_model spacy --output all_entities.csv --make_json all_entities.json
+```
+
+Here's the output. 
 
 ```
  "64": {
@@ -338,3 +347,120 @@ To extract entities using `docanalysis`, you specify the model you want to use.
         "abbreviation_end": []
     },
 ```
+Looking at the results, you might say, that's not very useful. Different kinds of entities are mixed up. But with `docanalysis`, you can specify entities using `--entities`, for example, ORG (organization) and extract only them. Here's how: 
+
+```
+docanalysis --project_name terpene_20 --spacy_model spacy --entities ORG --output all_org.csv --make_json all_org.json
+```
+
+The results: 
+```
+  "2823": {
+        "file_path": "C:\\Users\\shweata\\docanalysis_tutorial\\terpene_20\\PMC9104620\\sections\\2_body\\1_2._materials_and_methods\\3_2.3._plant_material_and_terpen\\3_p.xml",
+        "sentence": "The identification of terpenes was performed by using the National Institute of Standards and Technology (NIST) library based on mass spectrums and retention times (RT).",
+        "section": "MET",
+        "entities": [
+            "the National Institute of Standards and Technology",
+            "RT"
+        ],
+        "labels": [
+            "ORG",
+            "ORG"
+        ],
+        "position_start": [
+            54,
+            165
+        ],
+        "position_end": [
+            104,
+            167
+        ],
+        "abbreviations": [],
+        "abbreviations_longform": [],
+        "abbreviation_start": [],
+        "abbreviation_end": []
+    },
+```
+That's much better -- only one type of entity. But you don't have to be pulling organizations from all the sections of the papers. You would get sentence hits only to find out that the mentions of the organizations were in the Methods (MET) section. What if you wanted to know just about the affiliations of the authors? With `docanalysis`, you can even specify which section of the papers you want to extract entities from. You can choose from the following section options using `--search_section`:
+- ACK - Acknowledgements
+- AFF - Affiliations
+- AUT - Authors
+- CON - Conclusion
+- DIS - Discussion
+- ETH - Ethics
+- FIG - Figure 
+- INT - Introduction
+- KEY - Keywords
+- MET - Materials and Methods
+- RES - Results
+- TAB - Tabular column
+- TIL - Title group
+
+We can look into just the Affiliations by running:
+```
+docanalysis --project_name terpene_20 --spacy_model spacy --entities ORG --output aff_org.csv --make_json aff_org.json --search_section AFF
+``` 
+The results now look so much better. They are more useful, too.
+
+```
+ "6": {
+        "file_path": "C:\\Users\\shweata\\docanalysis_tutorial\\terpene_20\\PMC8982386\\sections\\1_front\\1_article-meta\\7_aff.xml",
+        "sentence": "1   Department of Biochemistry, Genetics and Microbiology, Forestry and Agricultural Biotechnology Institute (FABI), University of Pretoria , Pretoria 0028,  South Africa",
+        "section": "AFF",
+        "entities": [
+            "Department of Biochemistry",
+            "Genetics and Microbiology, Forestry",
+            "Agricultural Biotechnology Institute",
+            "University of Pretoria"
+        ],
+        "labels": [
+            "ORG",
+            "ORG",
+            "ORG",
+            "ORG"
+        ],
+        "position_start": [
+            4,
+            32,
+            72,
+            117
+        ],
+        "position_end": [
+            30,
+            67,
+            108,
+            139
+        ],
+        "abbreviations": [],
+        "abbreviations_longform": [],
+        "abbreviation_start": [],
+        "abbreviation_end": []
+    },
+    "7": {
+        "file_path": "C:\\Users\\shweata\\docanalysis_tutorial\\terpene_20\\PMC8982386\\sections\\1_front\\1_article-meta\\8_aff.xml",
+        "sentence": "2   College of Forest Resources and Environmental Science, Michigan Technological University , Houghton, MI 49931-1295,  USA",
+        "section": "AFF",
+        "entities": [
+            "College of Forest Resources and Environmental Science",
+            "Michigan Technological University"
+        ],
+        "labels": [
+            "ORG",
+            "ORG"
+        ],
+        "position_start": [
+            4,
+            59
+        ],
+        "position_end": [
+            57,
+            92
+        ],
+        "abbreviations": [],
+        "abbreviations_longform": [],
+        "abbreviation_start": [],
+        "abbreviation_end": []
+```
+The full results of this extraction are [here](https://gist.github.com/ShweataNHegde/372153918d78063038d2c0d7fdb7dae1).
+
+You can specify sections, even when you are searching papers using dictionaries. 
