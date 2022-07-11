@@ -278,7 +278,7 @@ MONEY Monetary values, including unit
 QUANTITY Measurements, as of weight or distance
 ORDINAL “first”, “second”
 CARDINAL Numerals that do not fall under another type
-
+```
 `spispacy` does:
 ...
 
