@@ -253,7 +253,34 @@ docanalysis --project_name terpene_20 --dictionary EO_PLANT EO_COMPOUND --output
 You can find the results, [here](https://gist.github.com/ShweataNHegde/f6a43fde6d31e381b70636367e6b714b).
 
 #### 3.2. For Named-Entities
-From [Wikipedia](https://en.wikipedia.org/wiki/Named_entity), "_In information extraction, a named entity is a [real-world object](https://en.wikipedia.org/wiki/Real_world_object), such as a person, location, organization, product, etc., that can be denoted with a [proper name](https://en.wikipedia.org/wiki/Proper_name). It can be abstract or have a physical existence_"
+From [Wikipedia](https://en.wikipedia.org/wiki/Named_entity), "_In information extraction, a named entity is a real-world object, such as a person, location, organization, product, etc., that can be denoted with a proper name. It can be abstract or have a physical existence". `docanalysis` uses `spacy` and `scispacy`models to extract Named-Entities from our papers. These models extract specific sets of Named-Entities.
+
+- `spacy` extracts [(source)](https://github.com/explosion/spaCy/issues/441#issuecomment-369143277):
+```
+2.6 Entity Names Annotation
+Names (often referred to as “Named Entities”) are annotated according to the following
+set of types:
+PERSON People, including fictional
+NORP Nationalities or religious or political groups
+FACILITY Buildings, airports, highways, bridges, etc.
+ORGANIZATION Companies, agencies, institutions, etc.
+GPE Countries, cities, states
+LOCATION Non-GPE locations, mountain ranges, bodies of water
+PRODUCT Vehicles, weapons, foods, etc. (Not services)
+EVENT Named hurricanes, battles, wars, sports events, etc.
+WORK OF ART Titles of books, songs, etc.
+LAW Named documents made into laws 
+LANGUAGE Any named language
+DATE Absolute or relative dates or periods
+TIME Times smaller than a day
+PERCENT Percentage (including “%”)
+MONEY Monetary values, including unit
+QUANTITY Measurements, as of weight or distance
+ORDINAL “first”, “second”
+CARDINAL Numerals that do not fall under another type
+```
+
+To extract entities using `docanalysis`, you specify the model you want to use.
 
 ```
  "64": {
