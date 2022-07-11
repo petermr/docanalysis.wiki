@@ -13,6 +13,7 @@
 ## Tester
 - Shweata N. Hegde
 - Windows 10 
+- Python version -> `Python 3.8.10`
 
 ## Setting up (skip the step if you are running this in a Jupyter Notebook or Google Colab)
 Useful; not essential.
@@ -180,7 +181,7 @@ You can either use the default dictionaries or custom ones. If you have a custom
 ```
 docanalysis --project_name terpene_20 --dictionary EO_PLANT --output plant.csv --make_json plant.json
 ```
-You can output the results either in `.csv` or `.json` format. 
+You can output any results from `docanalysis` either in `.csv` or `.json` format. 
 
 This task might take anywhere from a few seconds to more than 15 min. depending on the number of papers in the folder.
 ```
@@ -250,3 +251,63 @@ You can also search using multiple dictionaries. Like,
 docanalysis --project_name terpene_20 --dictionary EO_PLANT EO_COMPOUND --output plant_compound.csv --make_json plant_compound.json
 ```
 You can find the results, [here](https://gist.github.com/ShweataNHegde/f6a43fde6d31e381b70636367e6b714b).
+
+#### 3.2. For Named-Entities
+From [Wikipedia](https://en.wikipedia.org/wiki/Named_entity), "_In information extraction, a named entity is a [real-world object](https://en.wikipedia.org/wiki/Real_world_object), such as a person, location, organization, product, etc., that can be denoted with a [proper name](https://en.wikipedia.org/wiki/Proper_name). It can be abstract or have a physical existence_"
+
+```
+ "64": {
+        "file_path": "C:\\Users\\shweata\\docanalysis_tutorial\\terpene_20\\PMC9182305\\sections\\1_front\\1_article-meta\\18_abstract.xml",
+        "sentence": "Interestingly, floral fragrance compounds such as 3-carene, valencene, aromandendrene, menogene, and (+)- \u03b3 -gurjunene were first reported in the flowers of  P. notoginseng .",
+        "section": "ABS",
+        "entities": [
+            "3",
+            "first"
+        ],
+        "labels": [
+            "CARDINAL",
+            "ORDINAL"
+        ],
+        "position_start": [
+            50,
+            124
+        ],
+        "position_end": [
+            51,
+            129
+        ],
+        "abbreviations": [],
+        "abbreviations_longform": [],
+        "abbreviation_start": [],
+        "abbreviation_end": []
+    },
+    "65": {
+        "file_path": "C:\\Users\\shweata\\docanalysis_tutorial\\terpene_20\\PMC9182305\\sections\\1_front\\1_article-meta\\18_abstract.xml",
+        "sentence": "Cluster analysis showed that  P. notoginseng  with four-forked and three-forked leaves clustered into two subgroups, respectively.",
+        "section": "ABS",
+        "entities": [
+            "four",
+            "three",
+            "two"
+        ],
+        "labels": [
+            "CARDINAL",
+            "CARDINAL",
+            "CARDINAL"
+        ],
+        "position_start": [
+            51,
+            67,
+            102
+        ],
+        "position_end": [
+            55,
+            72,
+            105
+        ],
+        "abbreviations": [],
+        "abbreviations_longform": [],
+        "abbreviation_start": [],
+        "abbreviation_end": []
+    },
+```
