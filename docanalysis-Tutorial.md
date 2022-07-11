@@ -283,7 +283,6 @@ CARDINAL Numerals that do not fall under another type
 ...
 
 To use them from `docanalysis`, you specify the model using `--spacy_model`. Your command would look like this:
-```
 
 ```
 docanalysis --project_name terpene_20 --spacy_model spacy --output all_entities.csv --make_json all_entities.json
