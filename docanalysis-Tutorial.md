@@ -284,6 +284,8 @@ ORDINAL “first”, “second”
 CARDINAL Numerals that do not fall under another type
 ```
 `spispacy` does:
+- CHEMICAL
+- DISEASE
 ...
 
 To use them from `docanalysis`, you specify the model using `--spacy_model`. Your command would look like this:
