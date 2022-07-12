@@ -10,6 +10,10 @@
     - [3. Search papers...](#3-search-papers)
       - [3.1. For specific terms using dictionaries](#31-for-specific-terms-using-dictionaries)
         - [Default dictionary](#default-dictionary)
+      - [3.2. For Named-Entities](#32-for-named-entities)
+        - [Search specific sections](#search-specific-sections)
+        - [Create `ami-dict` of entities](#create-ami-dict-of-entities)
+      - [For abbreviations and their expansions](#for-abbreviations-and-their-expansions)
 ## Tester
 - Shweata N. Hegde
 - Windows 10 
@@ -380,7 +384,10 @@ The results:
         "abbreviation_end": []
     },
 ```
-That's much better -- only one type of entity. But you don't have to be pulling organizations from all the sections of the papers. You would get sentence hits only to find out that the mentions of the organizations were in the Methods (MET) section. What if you wanted to know just about the affiliations of the authors? With `docanalysis`, you can even specify which section of the papers you want to extract entities from. You can choose from the following section options using `--search_section`:
+That's much better -- only one type of entity. But you don't have to be pulling organizations from all the sections of the papers. You would get sentence hits only to find out that the mentions of the organizations were in the Methods (MET) section. What if you wanted to know just about the affiliations of the authors? With `docanalysis`, you can even specify which section of the papers you want to extract entities from.
+
+##### Search specific sections
+You can choose from the following section options using `--search_section`:
 - ACK - Acknowledgements
 - AFF - Affiliations
 - AUT - Authors
@@ -463,3 +470,32 @@ The results now look so much better. They are more useful, too.
 The full results of this extraction are [here](https://gist.github.com/ShweataNHegde/372153918d78063038d2c0d7fdb7dae1).
 
 You can specify sections, even when you are searching papers using dictionaries. 
+
+##### Create `ami-dict` of entities
+We previously used a dictionary to search the literature (say, EO_PLANT and EO_COMPOUND). `docanalysis` can also create such dictionaries from the extracted entities. 
+
+For example, we can create our own Organization dictionary that contains all the extracted organization names from the Affiliations section. Here's how you do it: 
+
+```
+docanalysis --project_name terpene_20 --make_ami_dict aff_org --spacy_model spacy --entities ORG --search_section AFF
+```
+Snippet of the dictionary we created: 
+```
+<?xml version="1.0"?>
+<dictionary title="aff_org">
+<entry count="3" term="Yunnan Agricultural University"/>
+<entry count="2" term="University of Colorado Boulder"/>
+<entry count="2" term="Shanghai University"/>
+<entry count="2" term="Shanghai 200444"/>
+<entry count="2" term="Hangzhou Normal University"/>
+<entry count="2" term="FI-33520 Tampere"/>
+<entry count="1" term="R&D&Innovation Department"/>
+<entry count="1" term="Applied Management and Space"/>
+<entry count="1" term="Laboratório de Biotecnologia Médica"/>
+<entry count="1" term="Innovation Center"/>
+<entry count="1" term="Instituto de Investigação e Inovação"/>
+<entry count="1" term="Escola Superior de Saúde"/>
+```
+You can find the full dictionary, [here](https://gist.github.com/ShweataNHegde/8ac8b69ad57e604fc3d7af96a3d6f24c)
+
+#### For abbreviations and their expansions
