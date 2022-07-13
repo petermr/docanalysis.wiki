@@ -1,7 +1,8 @@
-# `docanalysis` documentation
 Note to fellow testers: 
 - If you face problems, please raise an Issue (https://github.com/petermr/docanalysis/issues).
 - Please document your experience of running `docanalysis` on this Discussion thread - https://github.com/petermr/petermr/discussions/43
+# `docanalysis` documentation
+
 - [`docanalysis` documentation](#docanalysis-documentation)
   - [Tester](#tester)
   - [Setting up (skip the step if you are running this in a Jupyter Notebook or Google Colab)](#setting-up-skip-the-step-if-you-are-running-this-in-a-jupyter-notebook-or-google-colab)
