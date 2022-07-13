@@ -13,7 +13,8 @@
       - [3.2. For Named-Entities](#32-for-named-entities)
         - [Search specific sections](#search-specific-sections)
         - [Create `ami-dict` of entities](#create-ami-dict-of-entities)
-      - [For abbreviations and their expansions](#for-abbreviations-and-their-expansions)
+      - [3.3. For abbreviations and their expansions](#33-for-abbreviations-and-their-expansions)
+    - [Search HTML](#search-html)
 ## Tester
 - Shweata N. Hegde
 - Windows 10 
