@@ -30,9 +30,14 @@ cd docanalysis_tutorial
 ```
 python -m venv venv
 ```
-- Active virtual environment (different command on Mac)
+- Active virtual environment 
+Windows: 
 ```
 venv\Scripts\activate.bat
+```
+Mac:
+```
+source venv/bin/activate
 ```
 
 ## Installing `docanalysis`
@@ -500,4 +505,85 @@ Snippet of the dictionary we created:
 ```
 You can find the full dictionary, [here](https://gist.github.com/ShweataNHegde/8ac8b69ad57e604fc3d7af96a3d6f24c)
 
-#### For abbreviations and their expansions
+#### 3.3. For abbreviations and their expansions
+`docanalysis` uses Schwartz Hearts to extract abbreviations and expansions. 
+
+```
+docanalysis --project_name terpene_20 --extract_abb all_abb
+```
+
+`docanalysis` also gives us potential Wikidata IDs for the expansions. 
+
+```
+<dictionary title="all_abb">
+  <entry name="SNP" term="single nucleotide polymorphism" wikidataID="['//www.wikidata.org/wiki/Q501128', '//www.wikidata.org/wiki/Q59307391', '//www.wikidata.org/wiki/Q5243761', '//www.wikidata.org/wiki/Q65372898', '//www.wikidata.org/wiki/Q65379379', '//www.wikidata.org/wiki/Q62042429', '//www.wikidata.org/wiki/Q112890801']"/>
+  <entry name="GC-MS" term="gas chromatography&#8211;mass spectrometry" wikidataID="['//www.wikidata.org/wiki/Q873009', '//www.wikidata.org/wiki/Q105195015', '//www.wikidata.org/wiki/Q60448872', '//www.wikidata.org/wiki/Q56814273', '//www.wikidata.org/wiki/Q55593793']"/>
+  <entry name="GC-IMS" term="gas chromatography&#8211;ion mobility spectrometry" wikidataID="[]"/>
+  <entry name="OPLS-DA" term="Orthogonal partial least square discriminant analysis" wikidataID="[]"/>
+  <entry name="MIC" term="minimum inhibitory concentration" wikidataID="['//www.wikidata.org/wiki/Q597889']"/>
+  <entry name="MBC" term="minimum bactericidal concentration" wikidataID="['//www.wikidata.org/wiki/Q1158816']"/>
+  <entry name="YPs" term="Yeast particles" wikidataID="[]"/>
+  <entry name="ROS" term="reactive oxygen species" wikidataID="['//www.wikidata.org/wiki/Q424361', '//www.wikidata.org/wiki/Q96319527', '//www.wikidata.org/wiki/Q12377931', '//www.wikidata.org/wiki/Q14863432', '//www.wikidata.org/wiki/Q18050996', '//www.wikidata.org/wiki/Q21111970']"/>
+  <entry name="DPPH" term="diphenyl-2-picrylhydrazyl" wikidataID="[]"/>
+  <entry name="OTs" term="odor thresholds" wikidataID="[]"/>
+  <entry name="VOC" term="Volatile organic compounds" wikidataID="['//www.wikidata.org/wiki/Q910267', '//www.wikidata.org/wiki/Q112189644', '//www.wikidata.org/wiki/Q7939989', '//www.wikidata.org/wiki/Q21761670', '//www.wikidata.org/wiki/Q26152844', '//www.wikidata.org/wiki/Q66070215', '//www.wikidata.org/wiki/Q87076997']"/>
+  <entry name="HCE" term="human corneal epithelial" wikidataID="['//www.wikidata.org/wiki/Q54881856', '//www.wikidata.org/wiki/Q54399847']"/>
+  <entry name="ORAC" term="oxygen radical absorbance capacity" wikidataID="['//www.wikidata.org/wiki/Q902552']"/>
+  <entry name="MIC" term="minimum inhibitory concentration" wikidataID="['//www.wikidata.org/wiki/Q597889']"/>
+...
+```
+We get false hits like: 
+
+```
+  <entry name="CBD" term="cannabidiol" wikidataID="['//www.wikidata.org/wiki/Q422917', '//www.wikidata.org/wiki/Q105221018', 
+  <entry name="AEOs" term="Amomun tsao-ko  essential oils" wikidataID="[]"/>
+  <entry name="Lab FAS" term="Laboratorio de Fitoqu&#237;mica y alimentos saludables" wikidataID="[]"/>
+  <entry name="H.C." term="hector.carrasco@uatotonoma.cl" wikidataID="[]"/>
+  <entry name="S.C." term="Southwest Forestry University, Kunming 650224, China;  15846027621@163.com" wikidataID="[]"/>
+  <entry name="R.R." term="ruiruiswfu@163.com" wikidataID="[]"/>
+```
+Again, being specific about the section you want to extract information from can help! 
+
+### Search HTML
+
+Till now, we have worked with scientific papers that come in `XML` format. `docanalysis` also analyzes `HTML` documents in the same way. To tell that you have `HTML` files, you'll have to add `--search_html` flag to the command you use for searching, extracting, etc. For example, 
+
+```
+docanalysis --project_name C:\Users\shweata\ipcc_not_sectioned --extract_abb all_abb --search_html
+``` 
+And the result: 
+
+```
+<dictionary title="all_abb">
+  <entry name="solar  PV" term="solar photovoltaic" wikidataID="['//www.wikidata.org/wiki/Q217941', '//www.wikidata.org/wiki/Q28368735', '//www.wikidata.org/wiki/Q112956013', '//www.wikidata.org/wiki/Q112891840', '//www.wikidata.org/wiki/Q59264829', '//www.wikidata.org/wiki/Q57683955', '//www.wikidata.org/wiki/Q59261248']"/>
+  <entry name="SIDS" term="small island developing states" wikidataID="['//www.wikidata.org/wiki/Q1434887', '//www.wikidata.org/wiki/Q58260016', '//www.wikidata.org/wiki/Q56410642']"/>
+  <entry name="IPR" term="intellectual property rights" wikidataID="['//www.wikidata.org/wiki/Q108855835', '//www.wikidata.org/wiki/Q56049567', '//www.wikidata.org/wiki/Q47285236', '//www.wikidata.org/wiki/Q47458162', '//www.wikidata.org/wiki/Q47483563']"/>
+  <entry name="SDGs" term="Sustainable  Development Goals" wikidataID="[]"/>
+  <entry name="IAMs" term="Integrated  Assessment  Models" wikidataID="[]"/>
+  <entry name="TRLs" term="technology readiness levels" wikidataID="['//www.wikidata.org/wiki/Q1478071']"/>
+  <entry name="TRLs" term="Technology Readiness Levels" wikidataID="['//www.wikidata.org/wiki/Q1478071']"/>
+  <entry name="TRA" term="Technology  Readiness Assessment" wikidataID="[]"/>
+  <entry name="GPTs" term="General  purpose  technologies" wikidataID="[]"/>
+  <entry name="SM" term="smart manufacturing" wikidataID="['//www.wikidata.org/wiki/Q25112020', '//www.wikidata.org/wiki/Q97170530', '//www.wikidata.org/wiki/Q56807313', '//www.wikidata.org/wiki/Q58279820']"/>
+  <entry name="IoT" term="internet of things" wikidataID="['//www.wikidata.org/wiki/Q251212', '//www.wikidata.org/wiki/Q96708225', '//www.wikidata.org/wiki/Q96325266', '//www.wikidata.org/wiki/Q110262629', '//www.wikidata.org/wiki/Q59408925', '//www.wikidata.org/wiki/Q105700358', '//www.wikidata.org/wiki/Q106087667']"/>
+  <entry name="AI" term="artificial intelligence" wikidataID="['//www.wikidata.org/wiki/Q11660', '//www.wikidata.org/wiki/Q4801030', '//www.wikidata.org/wiki/Q221113', '//www.wikidata.org/wiki/Q128447', '//www.wikidata.org/wiki/Q107307291', '//www.wikidata.org/wiki/Q2865784', '//www.wikidata.org/wiki/Q4801033']"/>
+  <entry name="IAMs" term="Integrated  Assessment  Models" wikidataID="[]"/>
+  <entry name="SIS" term="Sectoral innovation systems" wikidataID="[]"/>
+  <entry name="MIS" term="Mission-oriented innovation systems" wikidataID="[]"/>
+  <entry name="MLP" term="multilevel perspective" wikidataID="['//www.wikidata.org/wiki/Q56806571']"/>
+```
+One caveat:
+
+Make sure you have your HTML files in the folder hierarchy that `docanalysis` expects. Here's the structure to follow: 
+
+```
+C:ipcc_not_sectioned
+|   all_abb.xml
++---chap16
+|   \---sections
+|           fulltext.flow.html
+|
+\---chap6
+    \---sections
+            fulltext.flow.html
+```
