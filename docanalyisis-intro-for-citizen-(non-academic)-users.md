@@ -15,7 +15,7 @@ _And that's about all I have to say about that._
 
 .
 
-##Edits to this copy is welcome and invited!
+**Edits to this copy is welcome and invited!**
 
   
 
