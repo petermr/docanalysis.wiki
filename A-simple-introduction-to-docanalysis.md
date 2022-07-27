@@ -1,8 +1,3 @@
-
-**Edits to this copy is welcome and invited!**
-
-  
-
 what is it?
 =================
 
