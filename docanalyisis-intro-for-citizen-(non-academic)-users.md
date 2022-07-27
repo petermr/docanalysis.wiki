@@ -111,7 +111,7 @@ here]** 🔔🔔
 
  
 
-what can you do with it?
+what can YOU do with it?
 ------------------------
 
 🔔🔔 **[FORMAT:\*\* "Do… X, SO YOU CAN…Y”\*\*]**
@@ -128,7 +128,7 @@ what can you do with it?
 
     -   z
 
--   use it on documents already residing on your machine to...
+-   transform the PDF documents already residing on your machine to facilitate/take the monotany out of....
 
  
 
