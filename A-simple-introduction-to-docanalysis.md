@@ -1,31 +1,10 @@
-`docanalysis` is simple enough to be used by anyone, but (we've been advised) non-academic/scientific users will be too overwhelmed by the thought of using terminal commands to _run_ `docanalysis`, let alone installing it.
-
-The text below is just an example of suggested **format** (not necessarily content) for describing the `docanalysis` "suite of tools" and how to use it, in a way that increases the likelihood of non-academic/scientific users feeling excitement rather than dread at the prospect of — likely for the first time ever — opening a terminal window to install and proceed to run `docanalysis` successfully.
-
-(Note: This is also a format that help the _non-academic media_ (news, magazine, and blog writers) to introduce our incredible tools to multitudes of other users and uses.)
-
-The format is generally follows this pattern: 
-
-`"It [does this]..., so you can... [x,y,z] (desired outcomes)...` and when appropriate `...without ["a,b,c"] (undesirable hassles)!`
-
-This format, along with strategic use of bullets and boldface type, allow the user to (comparatively) effortlessly and immediately _see_ why each feature or function can be of use to them and _feel_ a rush of adrenaline that comes with the desire to get that outcome.
-
-_And that's about all I have to say about that._
--- Forrest Gump
-
-.
 
 **Edits to this copy is welcome and invited!**
 
   
 
-about docanalysis
-=================
-
- 
-
 what is it?
------------
+=================
 
 `docanalysis` is an integrated suite of open-source [Command Line
 tools](https://en.wikipedia.org/wiki/Command-line_interface) ("programs”) that
@@ -74,9 +53,6 @@ seamless ability to...
 -   **extract** for display or output, organized data from text embedded images
     (.png, .jpg) containing “flowchart-type" biosynthetic pathways and legend,
     as well as caption text;
-
--   **section** \__\_ so that \___\_ … 🔔🔔(is this worth mentioning and
-    explaining in this context?)🔔🔔
 
 -   **annotate** recognized entities
 
