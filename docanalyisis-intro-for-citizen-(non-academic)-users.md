@@ -1,8 +1,8 @@
 `docanalysis` is simple enough to be used by anyone, but (we've been advised) non-academic/scientific users will be too overwhelmed by the thought of using terminal commands to _run_ `docanalysis`, let alone installing it.
 
-The text below is just an example of suggested **format** (not necessarily content) for describing the "`docanalysis' suite of tools" and how to use it, in a way that increases the likelihood of non-academic/scientific users feeling excitement rather than dread at the prospect of — likely for the first time ever — opening a terminal window to install `docanalysis` and proceed to running it successfully.
+The text below is just an example of suggested **format** (not necessarily content) for describing the `docanalysis` "suite of tools" and how to use it, in a way that increases the likelihood of non-academic/scientific users feeling excitement rather than dread at the prospect of — likely for the first time ever — opening a terminal window to install and proceed to run `docanalysis` successfully.
 
-(It is also a format that help the _non-academic media_ (news, magazine, and blog writers) to introduce our incredible tools to multitudes of other users and uses.)
+(Note: This is also a format that help the _non-academic media_ (news, magazine, and blog writers) to introduce our incredible tools to multitudes of other users and uses.)
 
 The format is generally follows this pattern: 
 
