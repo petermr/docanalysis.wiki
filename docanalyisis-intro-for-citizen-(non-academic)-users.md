@@ -94,7 +94,6 @@ seamless ability to...
 
  
 
- 
 
 how are people using it?
 ------------------------
